@@ -1,0 +1,49 @@
+burimi,metrika,modeli,vlera,mesatarja,std,min,max,fold_1,fold_2,fold_3,fold_4,fold_5
+test_set,Accuracy,Pa SMOTE,0.7736,,,,,,,,,
+test_set,Balanced accuracy,Pa SMOTE,0.7412,,,,,,,,,
+test_set,Precision (superhost),Pa SMOTE,0.5882,,,,,,,,,
+test_set,Recall / Sensitivity (superhost),Pa SMOTE,0.6667,,,,,,,,,
+test_set,Specificity (jo superhost),Pa SMOTE,0.8158,,,,,,,,,
+test_set,F1 (superhost),Pa SMOTE,0.625,,,,,,,,,
+test_set,Precision (jo superhost),Pa SMOTE,0.8611,,,,,,,,,
+test_set,Recall (jo superhost),Pa SMOTE,0.8158,,,,,,,,,
+test_set,F1 (jo superhost),Pa SMOTE,0.8378,,,,,,,,,
+test_set,F1 macro,Pa SMOTE,0.7314,,,,,,,,,
+test_set,F1 weighted,Pa SMOTE,0.7776,,,,,,,,,
+test_set,ROC-AUC,Pa SMOTE,0.7842,,,,,,,,,
+test_set,PR-AUC (average precision),Pa SMOTE,0.5728,,,,,,,,,
+test_set,TN,Pa SMOTE,31.0,,,,,,,,,
+test_set,FP,Pa SMOTE,7.0,,,,,,,,,
+test_set,FN,Pa SMOTE,5.0,,,,,,,,,
+test_set,TP,Pa SMOTE,10.0,,,,,,,,,
+cv_5fold,Accuracy,Pa SMOTE,,0.7887,0.0512,0.6981,0.8491,0.6981,0.8113,0.7736,0.8113,0.8491
+cv_5fold,Balanced accuracy,Pa SMOTE,,0.7177,0.0576,0.6346,0.7939,0.6346,0.7115,0.6807,0.7675,0.7939
+cv_5fold,Precision (superhost),Pa SMOTE,,0.642,0.1114,0.4375,0.7692,0.4375,0.7,0.6364,0.6667,0.7692
+cv_5fold,Recall (superhost),Pa SMOTE,,0.56,0.0879,0.4667,0.6667,0.5,0.5,0.4667,0.6667,0.6667
+cv_5fold,F1 (superhost),Pa SMOTE,,0.5939,0.0885,0.4667,0.7143,0.4667,0.5833,0.5385,0.6667,0.7143
+cv_5fold,ROC-AUC,Pa SMOTE,,0.8104,0.0801,0.6905,0.9088,0.6905,0.8828,0.7579,0.8123,0.9088
+cv_5fold,PR-AUC (average precision),Pa SMOTE,,0.6853,0.1045,0.532,0.851,0.532,0.7283,0.6463,0.6689,0.851
+test_set,Accuracy,Me SMOTE,0.717,,,,,,,,,
+test_set,Balanced accuracy,Me SMOTE,0.7018,,,,,,,,,
+test_set,Precision (superhost),Me SMOTE,0.5,,,,,,,,,
+test_set,Recall / Sensitivity (superhost),Me SMOTE,0.6667,,,,,,,,,
+test_set,Specificity (jo superhost),Me SMOTE,0.7368,,,,,,,,,
+test_set,F1 (superhost),Me SMOTE,0.5714,,,,,,,,,
+test_set,Precision (jo superhost),Me SMOTE,0.8485,,,,,,,,,
+test_set,Recall (jo superhost),Me SMOTE,0.7368,,,,,,,,,
+test_set,F1 (jo superhost),Me SMOTE,0.7887,,,,,,,,,
+test_set,F1 macro,Me SMOTE,0.6801,,,,,,,,,
+test_set,F1 weighted,Me SMOTE,0.7272,,,,,,,,,
+test_set,ROC-AUC,Me SMOTE,0.7579,,,,,,,,,
+test_set,PR-AUC (average precision),Me SMOTE,0.5117,,,,,,,,,
+test_set,TN,Me SMOTE,28.0,,,,,,,,,
+test_set,FP,Me SMOTE,10.0,,,,,,,,,
+test_set,FN,Me SMOTE,5.0,,,,,,,,,
+test_set,TP,Me SMOTE,10.0,,,,,,,,,
+cv_5fold,Accuracy,Me SMOTE,,0.7774,0.0679,0.6981,0.8679,0.6981,0.8679,0.6981,0.8113,0.8113
+cv_5fold,Balanced accuracy,Me SMOTE,,0.7359,0.0785,0.6281,0.8187,0.6575,0.8187,0.6281,0.8079,0.7675
+cv_5fold,Precision (superhost),Me SMOTE,,0.5957,0.1233,0.4444,0.7692,0.4444,0.7692,0.4667,0.6316,0.6667
+cv_5fold,Recall (superhost),Me SMOTE,,0.6438,0.1153,0.4667,0.8,0.5714,0.7143,0.4667,0.8,0.6667
+cv_5fold,F1 (superhost),Me SMOTE,,0.616,0.1113,0.4667,0.7407,0.5,0.7407,0.4667,0.7059,0.6667
+cv_5fold,ROC-AUC,Me SMOTE,,0.8087,0.0806,0.6905,0.907,0.6905,0.881,0.7491,0.8158,0.907
+cv_5fold,PR-AUC (average precision),Me SMOTE,,0.6851,0.1035,0.5259,0.8443,0.5259,0.7277,0.6552,0.6725,0.8443
